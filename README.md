@@ -12,7 +12,9 @@ O [Claude Code](https://claude.com/claude-code), com a sua conta. Não precisa t
 2. Crie a pasta abaixo, se ela não existir, e copie o `SKILL.md` para dentro:
    - Windows: `C:\Users\SEU-USUARIO\.claude\skills\ajudantes-subagentes-skill\`
    - Mac e Linux: `~/.claude/skills/ajudantes-subagentes-skill/`
-3. Abra uma conversa nova e peça: "usa ajudantes para revisar estes arquivos".
+3. Abra uma conversa nova e peça: "usa 2 ajudantes para resumir 2 arquivos de texto desta pasta".
+
+Ou peça ao Claude Code: "instale em ~/.claude/skills/ajudantes-subagentes-skill/ a skill deste repositório (só o SKILL.md)". Depois abra uma conversa nova para testar.
 
 ## Atualizar
 
